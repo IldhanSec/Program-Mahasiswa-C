@@ -1,0 +1,25 @@
+# Program Mahasiswa 
+
+- Ini adalah program mahasiswa yang simple dan tidak perlu ribet lagi,
+ program ini menggunakan Bahasa C sebagai dasarnya, dan perlu diketahui
+ bahwa C ini sangat cepat dalam hal tugas tugas yang berat sekalipun.
+ Saya menggunakan C karena saya ingin mengetahui system bekerja dari dalam,
+ C ini sedikit pusing di pelajari karena kalian harus mengerti alokasi memory manual, pointer dan pengelolaan memory leaks. Jika ada kesalahan sedikit saja ini bisa fatal dan bisa bocor kemana mana apalagi C ini bahaya jika tidak tau apa yang kalian input atau kalian program itu. 
+
+ - Maka dari itu projek mahasiswa ini adalah projek yang simple yang menggunakan bahasa C sebagai dasarnya. Di suatu saat nanti jika saya sudah bisa C atau sedikit mengerti tentang C saya akan menambahkan fitur yang lebih kompleks dari ini.
+
+
+ # Penggunaan
+
+ ```bash
+    
+    git clone https://github.com/IldhanSec/Program-Mahasiswa-C.git
+    cd Program-Mahasiswa-C
+    gcc mahasiswa.c -o mahasiswa
+    ./mahasiswa
+ ```
+
+ # Penutup
+
+ - Sekian dari saya terimakasih.
+
